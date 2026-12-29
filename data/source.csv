@@ -1,0 +1,201 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,TV Show,The Sandman 1,John Smith,"Actor C, Actor D",India,14-Jul-19,2019,TV-14,5 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s2,TV Show,Lucifer 2,David Miller,"Actor E, Actor F",United Kingdom,5-Jul-06,2006,TV-PG,3 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s3,Movie,Breaking Bad 3,David Miller,"Actor G, Actor H",Canada,8-Mar-14,2014,R,118 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s4,TV Show,Lucifer 4,John Smith,"Actor E, Actor F",India,20-Jul-15,2015,TV-PG,4 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s5,Movie,Squid Game 5,Ali Khan,"Actor G, Actor H",Germany,18-Jul-19,2019,TV-MA,95 min,Action,Sample Netflix dataset entry for data analysis practice.
+s6,TV Show,The Crown 6,David Miller,"Actor G, Actor H",Germany,15-Mar-18,2018,TV-PG,4 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s7,Movie,Ozark 7,Emma Wilson,"Actor G, Actor H",South Korea,11-Mar-07,2007,R,128 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s8,Movie,Lucifer 8,Emma Wilson,"Actor G, Actor H",United Kingdom,19-Sep-13,2013,PG-13,139 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s9,Movie,Narcos 9,Michael Brown,"Actor E, Actor F",Spain,10-Jan-15,2015,R,112 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s10,TV Show,Peaky Blinders 10,John Smith,"Actor C, Actor D",Canada,21-Feb-22,2022,TV-MA,5 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s11,Movie,Stranger Things 11,John Smith,"Actor A, Actor B",United States,17-Jul-11,2011,TV-PG,127 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s12,TV Show,Peaky Blinders 12,Michael Brown,"Actor G, Actor H",United States,4-Feb-17,2017,PG-13,2 Seasons,Crime,Sample Netflix dataset entry for data analysis practice.
+s13,TV Show,Dark 13,Emma Wilson,"Actor C, Actor D",Germany,2-Aug-10,2010,TV-MA,5 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s14,TV Show,Wednesday 14,Emma Wilson,"Actor G, Actor H",Spain,26-Nov-05,2005,TV-MA,1 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s15,TV Show,Enola Holmes 15,David Miller,"Actor C, Actor D",Spain,21-Sep-19,2019,TV-14,2 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s16,TV Show,Money Heist 16,John Smith,"Actor C, Actor D",United Kingdom,9-Oct-13,2013,TV-14,4 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s17,TV Show,Lupin 17,David Miller,"Actor C, Actor D",United Kingdom,1-Jan-09,2009,TV-PG,3 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s18,Movie,Ozark 18,Ali Khan,"Actor C, Actor D",United Kingdom,4-Aug-17,2017,TV-MA,135 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s19,TV Show,Stranger Things 19,Emma Wilson,"Actor A, Actor B",India,18-Apr-20,2020,TV-PG,1 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s20,TV Show,Wednesday 20,Sarah Johnson,"Actor A, Actor B",Canada,10-Mar-08,2008,TV-14,3 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s21,Movie,The Sandman 21,David Miller,"Actor G, Actor H",Spain,20-Aug-20,2020,TV-MA,122 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s22,TV Show,Wednesday 22,Emma Wilson,"Actor C, Actor D",Germany,28-Aug-15,2015,R,5 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s23,Movie,Ozark 23,Michael Brown,"Actor G, Actor H",South Korea,7-Apr-16,2016,TV-MA,91 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s24,Movie,Lupin 24,Michael Brown,"Actor G, Actor H",India,18-Oct-18,2018,R,117 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s25,TV Show,Dark 25,Michael Brown,"Actor E, Actor F",South Korea,6-Nov-15,2015,TV-MA,2 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s26,TV Show,Squid Game 26,David Miller,"Actor E, Actor F",South Korea,9-Dec-16,2016,R,2 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s27,TV Show,Ozark 27,John Smith,"Actor A, Actor B",Spain,2-Jun-17,2017,R,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s28,TV Show,The Irishman 28,John Smith,"Actor A, Actor B",Spain,28-May-13,2013,PG-13,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s29,TV Show,Extraction 29,Michael Brown,"Actor I, Actor J",Canada,28-Jun-08,2008,PG-13,4 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s30,TV Show,The Sandman 30,Ali Khan,"Actor E, Actor F",India,22-Aug-05,2005,TV-PG,5 Seasons,Crime,Sample Netflix dataset entry for data analysis practice.
+s31,Movie,Bird Box 31,John Smith,"Actor A, Actor B",Canada,9-Dec-19,2019,R,87 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s32,Movie,Breaking Bad 32,David Miller,"Actor G, Actor H",United States,21-Jul-17,2017,TV-MA,146 min,Action,Sample Netflix dataset entry for data analysis practice.
+s33,TV Show,The Irishman 33,John Smith,"Actor G, Actor H",Germany,17-Jul-19,2019,TV-MA,3 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s34,Movie,Breaking Bad 34,David Miller,"Actor A, Actor B",South Korea,1-Jan-05,2005,TV-PG,102 min,Action,Sample Netflix dataset entry for data analysis practice.
+s35,TV Show,The Crown 35,Ali Khan,"Actor G, Actor H",United Kingdom,13-Feb-17,2017,PG-13,3 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s36,TV Show,Black Mirror 36,Sarah Johnson,"Actor A, Actor B",Spain,1-Apr-22,2022,PG-13,2 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s37,Movie,Bird Box 37,Sarah Johnson,"Actor G, Actor H",Spain,2-Feb-19,2019,PG-13,128 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s38,Movie,Lucifer 38,Michael Brown,"Actor E, Actor F",Spain,7-Jan-09,2009,TV-14,143 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s39,Movie,The Irishman 39,John Smith,"Actor G, Actor H",Canada,1-May-12,2012,TV-PG,92 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s40,Movie,Lucifer 40,Emma Wilson,"Actor E, Actor F",United Kingdom,23-Oct-22,2022,R,142 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s41,TV Show,Narcos 41,Emma Wilson,"Actor A, Actor B",United Kingdom,27-May-14,2014,TV-14,2 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s42,Movie,Narcos 42,Emma Wilson,"Actor I, Actor J",United Kingdom,7-Jun-11,2011,PG-13,100 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s43,Movie,Money Heist 43,Ali Khan,"Actor A, Actor B",Canada,11-Dec-13,2013,PG-13,112 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s44,TV Show,Enola Holmes 44,Ali Khan,"Actor I, Actor J",Germany,23-Aug-17,2017,TV-14,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s45,Movie,Peaky Blinders 45,Sarah Johnson,"Actor G, Actor H",United Kingdom,25-Sep-07,2007,PG-13,88 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s46,TV Show,The Queen's Gambit 46,John Smith,"Actor C, Actor D",South Korea,25-May-16,2016,TV-MA,4 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s47,TV Show,Enola Holmes 47,Ali Khan,"Actor I, Actor J",Spain,22-Sep-09,2009,TV-MA,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s48,TV Show,Enola Holmes 48,David Miller,"Actor C, Actor D",Germany,14-Oct-18,2018,TV-PG,2 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s49,TV Show,The Irishman 49,Ali Khan,"Actor A, Actor B",South Korea,19-Apr-21,2021,TV-PG,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s50,Movie,Lucifer 50,Ali Khan,"Actor A, Actor B",United Kingdom,4-Aug-19,2019,TV-PG,86 min,Action,Sample Netflix dataset entry for data analysis practice.
+s51,Movie,Extraction 51,David Miller,"Actor A, Actor B",India,23-Apr-07,2007,TV-MA,139 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s52,TV Show,The Sandman 52,Michael Brown,"Actor C, Actor D",Canada,7-Dec-14,2014,PG-13,5 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s53,TV Show,The Crown 53,Ali Khan,"Actor E, Actor F",Canada,22-Mar-13,2013,PG-13,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s54,TV Show,Stranger Things 54,Sarah Johnson,"Actor A, Actor B",South Korea,4-Mar-21,2021,TV-14,2 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s55,Movie,Dark 55,Sarah Johnson,"Actor A, Actor B",United States,15-Sep-22,2022,TV-MA,130 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s56,Movie,The Witcher 56,David Miller,"Actor I, Actor J",United Kingdom,5-Dec-09,2009,TV-MA,98 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s57,Movie,Dark 57,David Miller,"Actor A, Actor B",United States,8-May-15,2015,TV-MA,113 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s58,Movie,The Crown 58,Ali Khan,"Actor A, Actor B",India,8-Sep-07,2007,TV-14,133 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s59,TV Show,Money Heist 59,Emma Wilson,"Actor C, Actor D",Canada,18-Mar-21,2021,TV-14,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s60,TV Show,Ozark 60,David Miller,"Actor A, Actor B",United States,24-Nov-09,2009,R,5 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s61,TV Show,Lucifer 61,Michael Brown,"Actor E, Actor F",India,19-Oct-07,2007,R,3 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s62,TV Show,Lupin 62,Emma Wilson,"Actor C, Actor D",India,22-Jan-13,2013,R,5 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s63,Movie,Lupin 63,Michael Brown,"Actor A, Actor B",Canada,22-Oct-22,2022,TV-MA,83 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s64,TV Show,Enola Holmes 64,Sarah Johnson,"Actor G, Actor H",Germany,5-Feb-15,2015,TV-MA,5 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s65,Movie,Peaky Blinders 65,Sarah Johnson,"Actor I, Actor J",United States,14-Sep-17,2017,R,149 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s66,TV Show,Wednesday 66,Ali Khan,"Actor I, Actor J",United Kingdom,11-Jan-06,2006,TV-PG,2 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s67,TV Show,Wednesday 67,Ali Khan,"Actor G, Actor H",United Kingdom,1-Sep-21,2021,TV-PG,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s68,TV Show,Wednesday 68,John Smith,"Actor G, Actor H",United States,2-Jul-10,2010,TV-14,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s69,TV Show,Peaky Blinders 69,John Smith,"Actor A, Actor B",Germany,17-Jul-14,2014,TV-14,3 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s70,Movie,Stranger Things 70,John Smith,"Actor A, Actor B",United Kingdom,11-Aug-13,2013,TV-PG,85 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s71,Movie,The Queen's Gambit 71,Michael Brown,"Actor A, Actor B",United States,25-Feb-08,2008,R,94 min,Action,Sample Netflix dataset entry for data analysis practice.
+s72,TV Show,Wednesday 72,David Miller,"Actor G, Actor H",Germany,6-Feb-09,2009,R,1 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s73,TV Show,Black Mirror 73,John Smith,"Actor C, Actor D",Spain,27-Nov-07,2007,R,5 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s74,Movie,Enola Holmes 74,John Smith,"Actor I, Actor J",United Kingdom,22-Apr-21,2021,TV-MA,95 min,Action,Sample Netflix dataset entry for data analysis practice.
+s75,Movie,Wednesday 75,David Miller,"Actor E, Actor F",United Kingdom,18-Feb-18,2018,TV-MA,110 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s76,Movie,Squid Game 76,Emma Wilson,"Actor I, Actor J",Germany,19-Dec-16,2016,TV-PG,147 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s77,Movie,Extraction 77,John Smith,"Actor G, Actor H",South Korea,14-Dec-21,2021,TV-MA,88 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s78,Movie,Lupin 78,Sarah Johnson,"Actor E, Actor F",Canada,2-Feb-13,2013,TV-PG,147 min,Action,Sample Netflix dataset entry for data analysis practice.
+s79,Movie,Dark 79,Ali Khan,"Actor I, Actor J",Germany,8-Dec-10,2010,TV-MA,126 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s80,Movie,Dark 80,Sarah Johnson,"Actor A, Actor B",India,26-Nov-21,2021,TV-14,96 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s81,TV Show,The Queen's Gambit 81,John Smith,"Actor C, Actor D",South Korea,21-Nov-11,2011,PG-13,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s82,Movie,Wednesday 82,David Miller,"Actor E, Actor F",Canada,15-Feb-16,2016,TV-PG,150 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s83,TV Show,The Queen's Gambit 83,Michael Brown,"Actor A, Actor B",South Korea,17-Jul-21,2021,R,5 Seasons,Crime,Sample Netflix dataset entry for data analysis practice.
+s84,TV Show,Stranger Things 84,Michael Brown,"Actor I, Actor J",South Korea,16-Feb-08,2008,TV-PG,3 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s85,TV Show,Extraction 85,Michael Brown,"Actor A, Actor B",India,18-Mar-14,2014,R,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s86,TV Show,Ozark 86,David Miller,"Actor G, Actor H",Germany,14-Jul-14,2014,R,3 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s87,Movie,Stranger Things 87,David Miller,"Actor C, Actor D",South Korea,26-Sep-09,2009,TV-MA,127 min,Action,Sample Netflix dataset entry for data analysis practice.
+s88,TV Show,Lucifer 88,John Smith,"Actor G, Actor H",Germany,15-Jan-11,2011,TV-14,2 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s89,TV Show,Extraction 89,Emma Wilson,"Actor E, Actor F",Spain,6-Sep-13,2013,TV-MA,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s90,Movie,Enola Holmes 90,Michael Brown,"Actor E, Actor F",Germany,15-Jan-07,2007,PG-13,147 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s91,TV Show,Squid Game 91,David Miller,"Actor E, Actor F",South Korea,1-Nov-11,2011,PG-13,3 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s92,TV Show,The Irishman 92,Sarah Johnson,"Actor G, Actor H",Spain,14-Dec-07,2007,TV-14,5 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s93,TV Show,Lupin 93,Emma Wilson,"Actor C, Actor D",Germany,23-Jul-16,2016,TV-14,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s94,TV Show,Money Heist 94,Ali Khan,"Actor E, Actor F",Germany,8-Mar-10,2010,PG-13,1 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s95,TV Show,The Queen's Gambit 95,John Smith,"Actor E, Actor F",South Korea,12-Dec-18,2018,TV-MA,3 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s96,TV Show,Enola Holmes 96,Michael Brown,"Actor E, Actor F",United Kingdom,1-Dec-21,2021,TV-MA,5 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s97,Movie,The Queen's Gambit 97,Sarah Johnson,"Actor E, Actor F",United Kingdom,10-Nov-08,2008,R,86 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s98,Movie,The Sandman 98,Ali Khan,"Actor C, Actor D",Canada,18-Feb-15,2015,R,88 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s99,Movie,Bird Box 99,Michael Brown,"Actor I, Actor J",Canada,16-Jan-15,2015,PG-13,97 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s100,TV Show,The Witcher 100,David Miller,"Actor A, Actor B",Germany,4-Jul-18,2018,PG-13,5 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s101,Movie,Ozark 101,John Smith,"Actor I, Actor J",India,17-Aug-14,2014,R,113 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s102,TV Show,Dark 102,John Smith,"Actor A, Actor B",Spain,22-Jun-05,2005,TV-MA,5 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s103,TV Show,The Sandman 103,Sarah Johnson,"Actor C, Actor D",Canada,4-Jan-17,2017,TV-MA,3 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s104,TV Show,Lupin 104,Sarah Johnson,"Actor I, Actor J",Germany,8-Apr-21,2021,R,5 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s105,Movie,Dark 105,Sarah Johnson,"Actor C, Actor D",Spain,9-Apr-05,2005,TV-MA,100 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s106,Movie,Dark 106,Emma Wilson,"Actor A, Actor B",Canada,13-May-07,2007,PG-13,106 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s107,Movie,The Crown 107,Ali Khan,"Actor A, Actor B",Spain,2-Apr-13,2013,TV-MA,106 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s108,Movie,Lupin 108,Emma Wilson,"Actor C, Actor D",Germany,8-Nov-12,2012,TV-MA,133 min,Action,Sample Netflix dataset entry for data analysis practice.
+s109,Movie,Ozark 109,Michael Brown,"Actor G, Actor H",United Kingdom,28-Apr-19,2019,TV-MA,83 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s110,Movie,The Queen's Gambit 110,David Miller,"Actor G, Actor H",Spain,15-Aug-05,2005,TV-14,92 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s111,Movie,Narcos 111,John Smith,"Actor I, Actor J",Canada,16-Oct-18,2018,TV-MA,131 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s112,TV Show,Dark 112,Sarah Johnson,"Actor I, Actor J",United States,12-Aug-09,2009,TV-PG,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s113,TV Show,Lucifer 113,David Miller,"Actor A, Actor B",Canada,16-Feb-15,2015,TV-MA,2 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s114,TV Show,Black Mirror 114,Sarah Johnson,"Actor A, Actor B",Canada,28-Aug-23,2023,TV-MA,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s115,Movie,Lucifer 115,Ali Khan,"Actor C, Actor D",United Kingdom,22-Dec-16,2016,TV-14,142 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s116,TV Show,Squid Game 116,Ali Khan,"Actor G, Actor H",India,14-Dec-05,2005,TV-PG,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s117,TV Show,Dark 117,Ali Khan,"Actor C, Actor D",Canada,8-Feb-17,2017,TV-PG,1 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s118,TV Show,Bird Box 118,Michael Brown,"Actor E, Actor F",India,28-Nov-12,2012,R,5 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s119,Movie,Money Heist 119,Emma Wilson,"Actor E, Actor F",United Kingdom,17-Mar-09,2009,R,138 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s120,Movie,Lucifer 120,David Miller,"Actor C, Actor D",United Kingdom,1-Oct-21,2021,R,88 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s121,Movie,Lupin 121,Michael Brown,"Actor A, Actor B",South Korea,10-Jan-05,2005,TV-PG,138 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s122,TV Show,The Witcher 122,Sarah Johnson,"Actor I, Actor J",United States,3-Jul-08,2008,TV-PG,1 Seasons,Crime,Sample Netflix dataset entry for data analysis practice.
+s123,TV Show,Ozark 123,John Smith,"Actor A, Actor B",India,24-Oct-14,2014,TV-MA,5 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s124,TV Show,Dark 124,Sarah Johnson,"Actor I, Actor J",United States,11-Jun-10,2010,PG-13,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s125,Movie,The Witcher 125,Emma Wilson,"Actor C, Actor D",Spain,17-Jan-08,2008,TV-PG,133 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s126,Movie,Lupin 126,David Miller,"Actor I, Actor J",India,26-Jul-10,2010,R,147 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s127,Movie,Lupin 127,John Smith,"Actor I, Actor J",Canada,16-Jul-06,2006,R,150 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s128,TV Show,Ozark 128,Sarah Johnson,"Actor A, Actor B",South Korea,18-Mar-09,2009,R,4 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s129,TV Show,Lupin 129,Emma Wilson,"Actor G, Actor H",Spain,21-Feb-21,2021,R,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s130,TV Show,Squid Game 130,David Miller,"Actor C, Actor D",Canada,18-Jul-21,2021,TV-14,2 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s131,Movie,Black Mirror 131,Ali Khan,"Actor I, Actor J",Canada,13-Oct-23,2023,R,101 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s132,Movie,Lupin 132,Sarah Johnson,"Actor G, Actor H",South Korea,12-Jun-06,2006,PG-13,146 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s133,TV Show,The Queen's Gambit 133,David Miller,"Actor E, Actor F",United Kingdom,21-Dec-19,2019,R,5 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s134,Movie,The Queen's Gambit 134,Ali Khan,"Actor C, Actor D",Germany,14-Jul-19,2019,TV-PG,84 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s135,TV Show,Lucifer 135,Ali Khan,"Actor I, Actor J",Canada,9-Dec-07,2007,R,3 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s136,TV Show,Lucifer 136,John Smith,"Actor A, Actor B",United States,24-Apr-22,2022,R,4 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s137,Movie,Money Heist 137,John Smith,"Actor G, Actor H",India,25-Jun-10,2010,R,100 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s138,TV Show,Narcos 138,Ali Khan,"Actor I, Actor J",Spain,14-Mar-06,2006,TV-MA,5 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s139,TV Show,Wednesday 139,Emma Wilson,"Actor E, Actor F",United Kingdom,5-Jul-12,2012,TV-MA,2 Seasons,Crime,Sample Netflix dataset entry for data analysis practice.
+s140,TV Show,The Sandman 140,Sarah Johnson,"Actor I, Actor J",South Korea,6-Jan-10,2010,TV-MA,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s141,TV Show,The Irishman 141,Ali Khan,"Actor A, Actor B",India,10-Nov-12,2012,PG-13,3 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s142,TV Show,Ozark 142,Ali Khan,"Actor C, Actor D",South Korea,4-Nov-08,2008,PG-13,1 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s143,Movie,Breaking Bad 143,Michael Brown,"Actor E, Actor F",United Kingdom,2-Sep-22,2022,PG-13,134 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s144,Movie,Squid Game 144,Ali Khan,"Actor I, Actor J",United States,16-Nov-10,2010,TV-14,87 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s145,TV Show,Lucifer 145,Ali Khan,"Actor A, Actor B",India,13-Oct-19,2019,TV-14,1 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s146,TV Show,Breaking Bad 146,John Smith,"Actor E, Actor F",India,9-Dec-12,2012,PG-13,3 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s147,TV Show,Wednesday 147,Sarah Johnson,"Actor C, Actor D",United Kingdom,13-Jul-13,2013,TV-MA,2 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s148,Movie,Squid Game 148,Sarah Johnson,"Actor C, Actor D",South Korea,14-Jan-11,2011,TV-14,101 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s149,TV Show,Wednesday 149,David Miller,"Actor A, Actor B",United Kingdom,13-Feb-21,2021,TV-14,4 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s150,TV Show,Squid Game 150,David Miller,"Actor G, Actor H",Germany,19-May-21,2021,TV-14,5 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s151,Movie,Money Heist 151,Michael Brown,"Actor G, Actor H",Spain,19-Mar-22,2022,TV-14,81 min,Action,Sample Netflix dataset entry for data analysis practice.
+s152,Movie,The Irishman 152,Michael Brown,"Actor C, Actor D",Canada,13-May-21,2021,TV-MA,118 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s153,TV Show,Dark 153,Michael Brown,"Actor G, Actor H",South Korea,27-Oct-20,2020,TV-MA,3 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s154,Movie,Peaky Blinders 154,Emma Wilson,"Actor I, Actor J",Spain,20-Aug-11,2011,TV-PG,127 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s155,Movie,Enola Holmes 155,Emma Wilson,"Actor I, Actor J",Spain,15-Aug-09,2009,PG-13,147 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s156,TV Show,Dark 156,John Smith,"Actor A, Actor B",Spain,26-Nov-06,2006,R,4 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s157,TV Show,The Crown 157,Ali Khan,"Actor C, Actor D",South Korea,13-Mar-20,2020,R,4 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s158,TV Show,The Irishman 158,John Smith,"Actor C, Actor D",Spain,18-Dec-13,2013,PG-13,4 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s159,TV Show,Lupin 159,David Miller,"Actor A, Actor B",Germany,19-Aug-06,2006,PG-13,1 Seasons,Action,Sample Netflix dataset entry for data analysis practice.
+s160,TV Show,Peaky Blinders 160,Emma Wilson,"Actor G, Actor H",South Korea,13-Sep-12,2012,PG-13,5 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s161,Movie,Black Mirror 161,John Smith,"Actor A, Actor B",India,22-Feb-05,2005,PG-13,96 min,Action,Sample Netflix dataset entry for data analysis practice.
+s162,Movie,Lucifer 162,Emma Wilson,"Actor G, Actor H",Spain,18-Oct-17,2017,TV-MA,96 min,Action,Sample Netflix dataset entry for data analysis practice.
+s163,Movie,Extraction 163,Sarah Johnson,"Actor C, Actor D",India,1-Sep-12,2012,PG-13,82 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s164,TV Show,Squid Game 164,Sarah Johnson,"Actor G, Actor H",United Kingdom,28-Jun-10,2010,TV-14,3 Seasons,Crime,Sample Netflix dataset entry for data analysis practice.
+s165,Movie,Money Heist 165,Michael Brown,"Actor A, Actor B",Canada,7-Mar-20,2020,PG-13,94 min,Thriller,Sample Netflix dataset entry for data analysis practice.
+s166,Movie,The Queen's Gambit 166,Sarah Johnson,"Actor I, Actor J",Germany,11-Jan-17,2017,PG-13,136 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s167,TV Show,Black Mirror 167,Michael Brown,"Actor G, Actor H",United States,2-Nov-18,2018,TV-MA,4 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s168,Movie,Black Mirror 168,John Smith,"Actor I, Actor J",Germany,12-Apr-20,2020,PG-13,89 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s169,Movie,Lupin 169,Emma Wilson,"Actor A, Actor B",Germany,6-Apr-14,2014,TV-14,145 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s170,Movie,Squid Game 170,Michael Brown,"Actor G, Actor H",Germany,3-Dec-13,2013,R,90 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s171,TV Show,Dark 171,John Smith,"Actor E, Actor F",Canada,8-Apr-23,2023,TV-MA,2 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s172,Movie,Enola Holmes 172,Emma Wilson,"Actor G, Actor H",India,3-Sep-07,2007,TV-14,83 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s173,Movie,Breaking Bad 173,David Miller,"Actor A, Actor B",Spain,3-Sep-22,2022,R,105 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s174,Movie,Wednesday 174,David Miller,"Actor C, Actor D",Germany,25-Oct-19,2019,TV-PG,105 min,Action,Sample Netflix dataset entry for data analysis practice.
+s175,Movie,Bird Box 175,Ali Khan,"Actor A, Actor B",United Kingdom,27-Jan-18,2018,R,119 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s176,TV Show,The Irishman 176,Sarah Johnson,"Actor G, Actor H",Canada,26-Nov-10,2010,R,3 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s177,Movie,Lucifer 177,David Miller,"Actor I, Actor J",Spain,26-Oct-19,2019,TV-14,146 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s178,Movie,Dark 178,Ali Khan,"Actor I, Actor J",United Kingdom,10-Dec-13,2013,TV-14,91 min,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s179,TV Show,Wednesday 179,John Smith,"Actor A, Actor B",India,14-May-16,2016,TV-14,5 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s180,TV Show,Ozark 180,John Smith,"Actor G, Actor H",Germany,13-Nov-20,2020,TV-14,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s181,Movie,Bird Box 181,Emma Wilson,"Actor I, Actor J",India,16-Sep-11,2011,R,107 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s182,TV Show,Breaking Bad 182,Sarah Johnson,"Actor C, Actor D",South Korea,2-Feb-13,2013,TV-14,3 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s183,Movie,Lucifer 183,Michael Brown,"Actor G, Actor H",India,12-Nov-17,2017,TV-MA,113 min,Drama,Sample Netflix dataset entry for data analysis practice.
+s184,Movie,The Crown 184,Ali Khan,"Actor C, Actor D",United Kingdom,18-May-16,2016,PG-13,92 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s185,Movie,The Sandman 185,David Miller,"Actor G, Actor H",Canada,8-Aug-07,2007,TV-14,132 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s186,TV Show,The Witcher 186,Michael Brown,"Actor E, Actor F",India,16-Sep-18,2018,TV-MA,5 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s187,TV Show,The Queen's Gambit 187,Emma Wilson,"Actor A, Actor B",Canada,12-Jun-06,2006,TV-14,5 Seasons,Mystery,Sample Netflix dataset entry for data analysis practice.
+s188,TV Show,Ozark 188,John Smith,"Actor I, Actor J",United States,3-Feb-08,2008,TV-14,1 Seasons,Sci-Fi,Sample Netflix dataset entry for data analysis practice.
+s189,Movie,Money Heist 189,David Miller,"Actor G, Actor H",Germany,18-Jan-22,2022,PG-13,134 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s190,TV Show,The Sandman 190,Sarah Johnson,"Actor E, Actor F",Spain,16-Aug-20,2020,PG-13,1 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s191,Movie,Dark 191,Emma Wilson,"Actor I, Actor J",United States,28-Jul-08,2008,PG-13,82 min,Action,Sample Netflix dataset entry for data analysis practice.
+s192,Movie,Breaking Bad 192,Michael Brown,"Actor A, Actor B",Canada,24-Oct-12,2012,R,111 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s193,Movie,Squid Game 193,David Miller,"Actor A, Actor B",India,24-Jul-18,2018,TV-MA,117 min,Mystery,Sample Netflix dataset entry for data analysis practice.
+s194,TV Show,Lucifer 194,John Smith,"Actor I, Actor J",Germany,24-Nov-16,2016,TV-14,2 Seasons,Thriller,Sample Netflix dataset entry for data analysis practice.
+s195,Movie,Money Heist 195,Michael Brown,"Actor G, Actor H",Spain,2-Oct-20,2020,PG-13,80 min,Adventure,Sample Netflix dataset entry for data analysis practice.
+s196,TV Show,Black Mirror 196,Ali Khan,"Actor G, Actor H",Canada,27-Jan-23,2023,TV-PG,3 Seasons,Adventure,Sample Netflix dataset entry for data analysis practice.
+s197,Movie,The Irishman 197,Michael Brown,"Actor E, Actor F",India,20-Sep-12,2012,R,87 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s198,Movie,Lupin 198,John Smith,"Actor C, Actor D",Canada,17-Oct-16,2016,PG-13,114 min,Crime,Sample Netflix dataset entry for data analysis practice.
+s199,TV Show,The Queen's Gambit 199,John Smith,"Actor I, Actor J",South Korea,28-Oct-18,2018,TV-14,5 Seasons,Drama,Sample Netflix dataset entry for data analysis practice.
+s200,Movie,Stranger Things 200,Michael Brown,"Actor G, Actor H",Spain,6-Dec-15,2015,TV-14,106 min,Crime,Sample Netflix dataset entry for data analysis practice.
